@@ -1,0 +1,2 @@
+# This project uses only the Python 3 standard library (dataclasses, typing, sys).
+# Python >= 3.7 is required.
